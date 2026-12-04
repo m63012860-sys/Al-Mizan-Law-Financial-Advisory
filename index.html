@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>كريم المنصور | مدرب واستشاري تطوير الأعمال والقيادة</title>
+    <title>الميزان | للاستشارات القانونية والمالية</title>
 
     <!-- Google Fonts: Cairo & Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,17 +15,16 @@
 
     <style>
         :root {
-            --bg-main: #FBF9F6;
+            --navy-dark: #0A1128;
+            --navy-mid: #14213D;
+            --gold: #C59B27;
+            --gold-light: #E6C767;
+            --bg-main: #F8FAFC;
             --bg-card: #FFFFFF;
-            --navy: #0F172A;
-            --navy-soft: #1E293B;
-            --accent: #B45309;         /* عنبر دافئ فخم */
-            --accent-light: #FEF3C7;
-            --gold: #D97706;
             --text-main: #1E293B;
             --text-muted: #64748B;
             --border: #E2E8F0;
-            --shadow: 0 14px 35px rgba(15, 23, 42, 0.06);
+            --shadow: 0 12px 32px rgba(10, 17, 40, 0.06);
             --transition: all 0.28s ease;
         }
 
@@ -52,23 +51,24 @@
         }
 
         /* Demo Strip */
-        .demo-banner {
-            background: var(--navy);
-            color: #FDE68A;
+        .demo-strip {
+            background: #050914;
+            color: var(--gold-light);
             text-align: center;
             padding: 6px 15px;
             font-size: 0.82rem;
             font-weight: 700;
+            border-bottom: 1px solid rgba(197, 155, 39, 0.25);
         }
 
         /* Header */
         header {
-            background: rgba(255, 255, 255, 0.96);
+            background: rgba(10, 17, 40, 0.97);
             backdrop-filter: blur(10px);
             position: sticky;
             top: 0;
             z-index: 1000;
-            border-bottom: 1px solid var(--border);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
         }
 
         .container {
@@ -81,30 +81,30 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            height: 76px;
+            height: 78px;
         }
 
-        .brand {
+        .logo {
             display: flex;
             align-items: center;
-            gap: 10px;
+            gap: 12px;
             text-decoration: none;
-            color: var(--navy);
+            color: #fff;
             font-weight: 800;
             font-size: 1.35rem;
         }
 
-        .brand-monogram {
-            width: 40px;
-            height: 40px;
-            background: var(--navy);
-            color: #FBBF24;
+        .logo-icon {
+            width: 42px;
+            height: 42px;
+            border: 1.5px solid var(--gold);
+            background: rgba(197, 155, 39, 0.12);
+            color: var(--gold-light);
             border-radius: 10px;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-weight: 800;
-            font-size: 1.15rem;
+            font-size: 1.2rem;
         }
 
         .nav-links {
@@ -116,14 +116,14 @@
 
         .nav-links a {
             text-decoration: none;
-            color: var(--text-main);
+            color: #CBD5E1;
             font-weight: 700;
-            font-size: 0.94rem;
+            font-size: 0.93rem;
             transition: var(--transition);
         }
 
         .nav-links a:hover {
-            color: var(--gold);
+            color: var(--gold-light);
         }
 
         .nav-actions {
@@ -133,9 +133,9 @@
         }
 
         .lang-btn {
-            background: var(--bg-main);
-            border: 1px solid var(--border);
-            color: var(--navy);
+            background: transparent;
+            border: 1px solid rgba(255, 255, 255, 0.28);
+            color: #fff;
             padding: 7px 14px;
             border-radius: 8px;
             font-family: inherit;
@@ -147,68 +147,70 @@
 
         .lang-btn:hover {
             border-color: var(--gold);
-            color: var(--gold);
+            color: var(--gold-light);
         }
 
         .mobile-btn {
             display: none;
             background: none;
             border: none;
+            color: #fff;
             font-size: 1.45rem;
-            color: var(--navy);
             cursor: pointer;
         }
 
         /* Hero Section */
         .hero {
-            padding: 75px 0 65px;
-            background: radial-gradient(circle at top left, rgba(217, 119, 6, 0.08), transparent 45%);
+            background: linear-gradient(125deg, rgba(10, 17, 40, 0.94), rgba(20, 33, 61, 0.88)),
+                        url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+            color: #fff;
+            padding: 85px 0;
+            border-bottom: 3px solid var(--gold);
         }
 
         .hero-grid {
             display: grid;
-            grid-template-columns: 1.2fr 0.8fr;
-            gap: 45px;
+            grid-template-columns: 1.25fr 0.75fr;
+            gap: 40px;
             align-items: center;
         }
 
-        .hero-pill {
+        .hero-badge {
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            background: var(--accent-light);
-            color: var(--accent);
+            background: rgba(197, 155, 39, 0.16);
+            border: 1px solid var(--gold);
+            color: var(--gold-light);
             padding: 6px 16px;
             border-radius: 50px;
             font-size: 0.86rem;
-            font-weight: 800;
-            margin-bottom: 18px;
+            font-weight: 700;
+            margin-bottom: 20px;
         }
 
         .hero h1 {
-            font-size: clamp(2.1rem, 4.5vw, 3.3rem);
+            font-size: clamp(2.1rem, 4.4vw, 3.3rem);
             font-weight: 800;
-            color: var(--navy);
             line-height: 1.25;
             margin-bottom: 16px;
         }
 
         .hero h1 span {
-            color: var(--gold);
+            color: var(--gold-light);
         }
 
         .hero p {
-            color: var(--text-muted);
-            font-size: 1.08rem;
-            margin-bottom: 28px;
-            max-width: 580px;
+            color: #CBD5E1;
+            font-size: 1.06rem;
+            margin-bottom: 30px;
+            max-width: 600px;
         }
 
         .hero-btns {
             display: flex;
             flex-wrap: wrap;
             gap: 14px;
-            margin-bottom: 36px;
         }
 
         .btn {
@@ -217,7 +219,7 @@
             justify-content: center;
             gap: 8px;
             padding: 13px 26px;
-            border-radius: 10px;
+            border-radius: 9px;
             font-family: inherit;
             font-weight: 700;
             font-size: 0.95rem;
@@ -227,89 +229,58 @@
             transition: var(--transition);
         }
 
-        .btn-navy {
-            background: var(--navy);
-            color: #fff;
-        }
-
-        .btn-navy:hover {
-            background: var(--navy-soft);
-            transform: translateY(-2px);
-        }
-
         .btn-gold {
             background: var(--gold);
-            color: #fff;
+            color: #0A1128;
         }
 
         .btn-gold:hover {
-            background: var(--accent);
+            background: var(--gold-light);
             transform: translateY(-2px);
         }
 
-        .btn-outline {
-            background: #fff;
-            border-color: var(--border);
-            color: var(--navy);
-        }
-
-        .btn-outline:hover {
-            border-color: var(--gold);
-            color: var(--gold);
-        }
-
-        .hero-stats {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 16px;
-            padding-top: 24px;
-            border-top: 1px solid var(--border);
-        }
-
-        .stat-box strong {
-            display: block;
-            font-size: 1.7rem;
-            font-weight: 800;
-            color: var(--navy);
-            line-height: 1.1;
-        }
-
-        .stat-box span {
-            font-size: 0.85rem;
-            color: var(--text-muted);
-            font-weight: 600;
-        }
-
-        .coach-portrait-card {
-            position: relative;
-            background: var(--navy);
-            border-radius: 22px;
-            padding: 14px;
-            box-shadow: 0 22px 45px rgba(15, 23, 42, 0.14);
-        }
-
-        .coach-portrait-card img {
-            width: 100%;
-            height: 410px;
-            object-fit: cover;
-            border-radius: 16px;
-            display: block;
-        }
-
-        .portrait-badge {
-            position: absolute;
-            bottom: 28px;
-            right: 28px;
-            left: 28px;
-            background: rgba(15, 23, 42, 0.9);
-            backdrop-filter: blur(8px);
+        .btn-outline-light {
+            background: transparent;
+            border-color: rgba(255, 255, 255, 0.35);
             color: #fff;
-            padding: 14px 18px;
-            border-radius: 12px;
-            border: 1px solid rgba(251, 191, 36, 0.35);
+        }
+
+        .btn-outline-light:hover {
+            border-color: var(--gold-light);
+            color: var(--gold-light);
+        }
+
+        .hero-trust-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(197, 155, 39, 0.3);
+            border-radius: 18px;
+            padding: 30px 26px;
+        }
+
+        .trust-item {
             display: flex;
-            justify-content: space-between;
             align-items: center;
+            gap: 14px;
+            padding: 14px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .trust-item:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .trust-item i {
+            width: 40px;
+            height: 40px;
+            background: rgba(197, 155, 39, 0.16);
+            color: var(--gold-light);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
         }
 
         /* Sections General */
@@ -319,7 +290,7 @@
 
         .section-head {
             text-align: center;
-            max-width: 680px;
+            max-width: 700px;
             margin: 0 auto 48px;
         }
 
@@ -332,9 +303,9 @@
         }
 
         .section-title {
-            font-size: clamp(1.75rem, 3.2vw, 2.4rem);
+            font-size: clamp(1.75rem, 3.2vw, 2.35rem);
             font-weight: 800;
-            color: var(--navy);
+            color: var(--navy-dark);
             margin-bottom: 10px;
         }
 
@@ -343,244 +314,233 @@
             font-size: 1.02rem;
         }
 
-        /* About Bio Card */
-        .about-box {
-            background: var(--bg-card);
-            border: 1px solid var(--border);
-            border-radius: 20px;
-            padding: 40px;
-            box-shadow: var(--shadow);
-            display: grid;
-            grid-template-columns: 1.2fr 0.8fr;
-            gap: 35px;
-            align-items: center;
-        }
-
-        .pillars-list {
-            list-style: none;
+        /* Practice Areas (Legal + Financial) */
+        .filter-tabs {
             display: flex;
-            flex-direction: column;
-            gap: 14px;
-        }
-
-        .pillars-list li {
-            background: var(--bg-main);
-            padding: 14px 18px;
-            border-radius: 12px;
-            border-right: 4px solid var(--gold);
-            font-weight: 700;
-            color: var(--navy);
-            display: flex;
-            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
             gap: 10px;
+            margin-bottom: 34px;
         }
 
-        body[dir="ltr"] .pillars-list li {
-            border-right: none;
-            border-left: 4px solid var(--gold);
-        }
-
-        /* Courses & Programs */
-        .programs-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
-            gap: 26px;
-        }
-
-        .program-card {
-            background: var(--bg-card);
+        .tab-btn {
+            padding: 8px 20px;
+            border-radius: 50px;
             border: 1px solid var(--border);
-            border-radius: 18px;
-            overflow: hidden;
-            box-shadow: var(--shadow);
-            display: flex;
-            flex-direction: column;
+            background: #fff;
+            color: var(--text-main);
+            font-family: inherit;
+            font-weight: 700;
+            font-size: 0.88rem;
+            cursor: pointer;
             transition: var(--transition);
         }
 
-        .program-card:hover {
-            transform: translateY(-6px);
-            border-color: var(--gold);
+        .tab-btn.active, .tab-btn:hover {
+            background: var(--navy-dark);
+            color: var(--gold-light);
+            border-color: var(--navy-dark);
         }
 
-        .program-img {
-            height: 200px;
-            background-size: cover;
-            background-position: center;
-            position: relative;
-        }
-
-        .program-type {
-            position: absolute;
-            top: 14px;
-            right: 14px;
-            background: var(--navy);
-            color: #FBBF24;
-            padding: 4px 12px;
-            border-radius: 50px;
-            font-size: 0.78rem;
-            font-weight: 700;
-        }
-
-        .program-body {
-            padding: 24px;
-            flex: 1;
-            display: flex;
-            flex-direction: column;
-        }
-
-        .program-meta {
-            display: flex;
-            gap: 14px;
-            font-size: 0.83rem;
-            color: var(--text-muted);
-            margin-bottom: 8px;
-            font-weight: 600;
-        }
-
-        .program-body h3 {
-            font-size: 1.22rem;
-            color: var(--navy);
-            margin-bottom: 10px;
-        }
-
-        .program-body p {
-            color: var(--text-muted);
-            font-size: 0.92rem;
-            margin-bottom: 20px;
-        }
-
-        .program-footer {
-            margin-top: auto;
-            padding-top: 16px;
-            border-top: 1px solid var(--border);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .program-price {
-            font-size: 1.3rem;
-            font-weight: 800;
-            color: var(--navy);
-        }
-
-        /* Books & Digital Resources */
-        .books-grid {
+        .services-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
             gap: 24px;
         }
 
-        .book-card {
+        .service-card {
             background: var(--bg-card);
             border: 1px solid var(--border);
             border-radius: 16px;
-            padding: 26px;
-            display: flex;
-            gap: 18px;
-            align-items: flex-start;
+            padding: 30px 26px;
             box-shadow: var(--shadow);
+            transition: var(--transition);
+            border-top: 3px solid transparent;
         }
 
-        .book-cover {
-            min-width: 82px;
-            height: 112px;
-            background: linear-gradient(135deg, var(--navy), var(--navy-soft));
-            color: #FBBF24;
-            border-radius: 10px;
+        .service-card:hover {
+            transform: translateY(-5px);
+            border-top-color: var(--gold);
+        }
+
+        .srv-icon {
+            width: 52px;
+            height: 52px;
+            background: rgba(10, 17, 40, 0.06);
+            color: var(--navy-dark);
+            border-radius: 12px;
             display: flex;
-            flex-direction: column;
             align-items: center;
             justify-content: center;
-            text-align: center;
-            padding: 8px;
-            font-weight: 800;
-            font-size: 0.82rem;
-            border: 1px solid var(--gold);
+            font-size: 1.35rem;
+            margin-bottom: 18px;
         }
 
-        /* Testimonials */
-        .testimonials-grid {
+        .srv-cat {
+            font-size: 0.78rem;
+            font-weight: 800;
+            color: var(--gold);
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        .service-card h3 {
+            font-size: 1.2rem;
+            color: var(--navy-dark);
+            margin-bottom: 10px;
+        }
+
+        .service-card p {
+            color: var(--text-muted);
+            font-size: 0.92rem;
+        }
+
+        /* Team Section */
+        .bg-soft {
+            background: #F1F5F9;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 26px;
+        }
+
+        .partner-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            text-align: center;
+        }
+
+        .partner-img {
+            height: 240px;
+            background-size: cover;
+            background-position: top center;
+        }
+
+        .partner-body {
+            padding: 22px;
+        }
+
+        .partner-role {
+            color: var(--gold);
+            font-weight: 700;
+            font-size: 0.85rem;
+            display: block;
+            margin-bottom: 6px;
+        }
+
+        .partner-body h3 {
+            font-size: 1.18rem;
+            color: var(--navy-dark);
+            margin-bottom: 8px;
+        }
+
+        .partner-body p {
+            color: var(--text-muted);
+            font-size: 0.88rem;
+        }
+
+        /* Legal & Financial Briefs / Insights */
+        .articles-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
             gap: 24px;
         }
 
-        .review-card {
+        .article-card {
             background: var(--bg-card);
             border: 1px solid var(--border);
             border-radius: 16px;
-            padding: 28px;
+            padding: 26px;
             box-shadow: var(--shadow);
+            display: flex;
+            flex-direction: column;
         }
 
-        .stars {
-            color: #F59E0B;
+        .article-tag {
+            display: inline-block;
+            background: rgba(197, 155, 39, 0.14);
+            color: #926F14;
+            padding: 3px 12px;
+            border-radius: 50px;
+            font-size: 0.78rem;
+            font-weight: 700;
             margin-bottom: 12px;
-            font-size: 0.9rem;
+            align-self: flex-start;
         }
 
-        .review-card p {
-            color: var(--text-main);
-            font-size: 0.95rem;
+        .article-card h3 {
+            font-size: 1.15rem;
+            color: var(--navy-dark);
+            margin-bottom: 10px;
+        }
+
+        .article-card p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
             margin-bottom: 18px;
         }
 
-        .reviewer {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
-
-        .reviewer-avatar {
-            width: 42px;
-            height: 42px;
-            border-radius: 50%;
-            background: var(--accent-light);
-            color: var(--accent);
-            display: flex;
-            align-items: center;
-            justify-content: center;
+        .read-btn {
+            margin-top: auto;
+            background: none;
+            border: none;
+            color: var(--navy-dark);
+            font-family: inherit;
             font-weight: 800;
+            font-size: 0.9rem;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            align-self: flex-start;
         }
 
-        /* 1-on-1 Session Booking */
-        .booking-card {
-            background: var(--navy);
+        .read-btn:hover {
+            color: var(--gold);
+        }
+
+        /* Consultation Booking Form */
+        .consult-box {
+            background: var(--navy-dark);
             color: #fff;
             border-radius: 22px;
             padding: 45px;
             display: grid;
-            grid-template-columns: 1fr 1.15fr;
+            grid-template-columns: 1fr 1.2fr;
             gap: 40px;
             align-items: center;
+            border: 1px solid rgba(197, 155, 39, 0.25);
         }
 
-        .booking-info h2 {
-            font-size: 1.95rem;
+        .consult-info h2 {
+            font-size: 1.9rem;
             margin-bottom: 14px;
         }
 
-        .booking-info p {
+        .consult-info p {
             color: #CBD5E1;
             margin-bottom: 24px;
         }
 
-        .booking-list {
-            list-style: none;
-        }
-
-        .booking-list li {
-            margin-bottom: 12px;
+        .nda-badge {
+            background: rgba(197, 155, 39, 0.14);
+            border: 1px solid rgba(197, 155, 39, 0.35);
+            padding: 14px 16px;
+            border-radius: 12px;
+            color: var(--gold-light);
+            font-size: 0.88rem;
+            font-weight: 600;
             display: flex;
             align-items: center;
             gap: 10px;
-            color: #FDE68A;
-            font-weight: 600;
         }
 
-        .booking-form {
+        .consult-form {
             background: #fff;
             color: var(--text-main);
             padding: 32px;
@@ -594,7 +554,7 @@
         }
 
         .form-group {
-            margin-bottom: 16px;
+            margin-bottom: 15px;
         }
 
         .form-group label {
@@ -618,51 +578,98 @@
             border-color: var(--gold);
         }
 
+        /* Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(10, 17, 40, 0.78);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .modal.open {
+            display: flex;
+        }
+
+        .modal-card {
+            background: #fff;
+            max-width: 560px;
+            width: 100%;
+            border-radius: 16px;
+            padding: 32px;
+            position: relative;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 16px;
+            left: 18px;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--text-muted);
+        }
+
         /* Footer */
         footer {
-            background: #090D16;
+            background: #050914;
             color: #94A3B8;
-            padding: 50px 0 24px;
-            text-align: center;
+            padding: 55px 0 24px;
             font-size: 0.9rem;
         }
 
-        .social-row {
-            display: flex;
-            justify-content: center;
-            gap: 14px;
-            margin-bottom: 18px;
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 32px;
+            padding-bottom: 32px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
         }
 
-        .social-row a {
-            width: 40px;
-            height: 40px;
-            border-radius: 50%;
-            background: rgba(255, 255, 255, 0.08);
+        .footer-col h4 {
             color: #fff;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-decoration: none;
-            transition: var(--transition);
+            margin-bottom: 14px;
+            font-size: 1.05rem;
         }
 
-        .social-row a:hover {
-            background: var(--gold);
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 8px;
+        }
+
+        .footer-col ul a {
+            color: #94A3B8;
+            text-decoration: none;
+        }
+
+        .footer-col ul a:hover {
+            color: var(--gold-light);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 22px;
         }
 
         @media (max-width: 880px) {
-            .hero-grid, .about-box, .booking-card { grid-template-columns: 1fr; }
+            .hero-grid, .consult-box { grid-template-columns: 1fr; }
             .nav-links {
                 display: none;
                 position: absolute;
-                top: 76px;
+                top: 78px;
                 left: 0;
                 right: 0;
-                background: #fff;
+                background: var(--navy-dark);
                 flex-direction: column;
                 padding: 22px;
-                border-bottom: 1px solid var(--border);
+                border-bottom: 1px solid var(--gold);
             }
             .nav-links.active { display: flex; }
             .mobile-btn { display: block; }
@@ -670,32 +677,31 @@
 
         @media (max-width: 550px) {
             .form-row { grid-template-columns: 1fr; }
-            .booking-card { padding: 26px; }
+            .consult-box { padding: 26px; }
         }
     </style>
 </head>
 <body>
 
     <!-- Top Demo Notice -->
-    <div class="demo-banner" data-ar="نموذج عرض تفاعلي (Live Demo) لموقع مدرب واستشاري — جميع البيانات افتراضية لأغراض العرض"
-         data-en="Interactive Live Demo for Personal Brand & Coach Portfolio — All data is placeholder for showcase">
-        نموذج عرض تفاعلي (Live Demo) لموقع مدرب واستشاري — جميع البيانات افتراضية لأغراض العرض
+    <div class="demo-strip" data-ar="نموذج عرض تفاعلي (Live Demo) لمكتب محاماة واستشارات مالية وقانونية — جميع البيانات افتراضية"
+         data-en="Interactive Live Demo for Law Firm & Financial Consultancy — All data is placeholder for showcase">
+        نموذج عرض تفاعلي (Live Demo) لمكتب محاماة واستشارات مالية وقانونية — جميع البيانات افتراضية
     </div>
 
     <!-- Header -->
     <header>
         <div class="container nav-bar">
-            <a href="#" class="brand">
-                <div class="brand-monogram">KM</div>
-                <span data-ar="كريم المنصور" data-en="Karim Al-Mansour">كريم المنصور</span>
+            <a href="#" class="logo">
+                <div class="logo-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+                <span data-ar="الميزان للاستشارات" data-en="AL-MIZAN ADVISORY">الميزان للاستشارات</span>
             </a>
 
             <ul class="nav-links" id="navLinks">
-                <li><a href="#about" data-ar="نبذة عني" data-en="About Me">نبذة عني</a></li>
-                <li><a href="#programs" data-ar="البرامج التدريبية" data-en="Programs">البرامج التدريبية</a></li>
-                <li><a href="#books" data-ar="الكتب والأدلة" data-en="Books & Guides">الكتب والأدلة</a></li>
-                <li><a href="#reviews" data-ar="قصص النجاح" data-en="Testimonials">قصص النجاح</a></li>
-                <li><a href="#booking" data-ar="احجز جلستك" data-en="Book Session">احجز جلستك</a></li>
+                <li><a href="#practice" data-ar="مجالات الممارسة" data-en="Practice Areas">مجالات الممارسة</a></li>
+                <li><a href="#team" data-ar="الشركاء والمستشارون" data-en="Partners">الشركاء والمستشارون</a></li>
+                <li><a href="#insights" data-ar="مقالات قانونية ومالية" data-en="Insights">مقالات قانونية ومالية</a></li>
+                <li><a href="#consultation" data-ar="احجز استشارة" data-en="Book Consultation">احجز استشارة</a></li>
             </ul>
 
             <div class="nav-actions">
@@ -705,310 +711,255 @@
         </div>
     </header>
 
-    <!-- Hero Section -->
+    <!-- Hero -->
     <section class="hero">
         <div class="container hero-grid">
             <div>
-                <div class="hero-pill">
-                    <i class="fa-solid fa-award"></i>
-                    <span data-ar="مدرب معتمد ومستشار تطوير الأعمال والمهارات" data-en="Certified Business & Leadership Coach">مدرب معتمد ومستشار تطوير الأعمال والمهارات</span>
+                <div class="hero-badge">
+                    <i class="fa-solid fa-landmark"></i>
+                    <span data-ar="محاماة • استشارات شركات • تخطيط مالي وضريبي" data-en="Corporate Law • Financial & Tax Advisory">محاماة • استشارات شركات • تخطيط مالي وضريبي</span>
                 </div>
-                <h1 data-ar="أساعدك على تحويل <span>أفكارك وطموحك</span> إلى خطة عمل قابلة للتنفيذ"
-                    data-en="Helping You Turn <span>Ideas & Ambition</span> Into Actionable Growth">
-                    أساعدك على تحويل <span>أفكارك وطموحك</span> إلى خطة عمل قابلة للتنفيذ
+                <h1 data-ar="نحمي استثماراتك ونرسم <span>مسارك القانوني والمالي</span> بثقة"
+                    data-en="Protecting Your Investments With <span>Legal & Financial</span> Precision">
+                    نحمي استثماراتك ونرسم <span>مسارك القانوني والمالي</span> بثقة
                 </h1>
-                <p data-ar="برامج تدريبية عملية، جلسات توجيه فردية (1-on-1)، وورش عمل تفاعلية مصممة لرواد الأعمال والقادة لبناء أنظمة عمل ناجحة ومستدامة."
-                   data-en="Practical training programs, 1-on-1 coaching sessions, and interactive workshops designed for founders and leaders.">
-                    برامج تدريبية عملية، جلسات توجيه فردية (1-on-1)، وورش عمل تفاعلية مصممة لرواد الأعمال والقادة لبناء أنظمة عمل ناجحة ومستدامة.
+                <p data-ar="مكتب متكامل يجمع بين الخبرة القانونية في تأسيس الشركات وصياغة العقود والتقاضي، وبين الاستشارات المالية والمراجعة الضريبية لرواد الأعمال والمؤسسات."
+                   data-en="An integrated firm combining corporate law, contract drafting, and litigation with financial advisory and tax planning for enterprises.">
+                    مكتب متكامل يجمع بين الخبرة القانونية في تأسيس الشركات وصياغة العقود والتقاضي، وبين الاستشارات المالية والمراجعة الضريبية لرواد الأعمال والمؤسسات.
                 </p>
-
                 <div class="hero-btns">
-                    <a href="#booking" class="btn btn-navy">
+                    <a href="#consultation" class="btn btn-gold">
                         <i class="fa-solid fa-calendar-check"></i>
-                        <span data-ar="احجز جلسة استشارية" data-en="Book a Coaching Session">احجز جلسة استشارية</span>
+                        <span data-ar="احجز استشارة سرية" data-en="Book Confidential Consultation">احجز استشارة سرية</span>
                     </a>
-                    <a href="#programs" class="btn btn-outline">
-                        <i class="fa-solid fa-graduation-cap"></i>
-                        <span data-ar="استكشف البرامج" data-en="Explore Programs">استكشف البرامج</span>
+                    <a href="#practice" class="btn btn-outline-light">
+                        <i class="fa-solid fa-briefcase"></i>
+                        <span data-ar="استكشف تخصصاتنا" data-en="Explore Practice Areas">استكشف تخصصاتنا</span>
                     </a>
                 </div>
-
-                <div class="hero-stats">
-                    <div class="stat-box">
-                        <strong>+4,500</strong>
-                        <span data-ar="متدرب وخريج" data-en="Trained Graduates">متدرب وخريج</span>
-                    </div>
-                    <div class="stat-box">
-                        <strong>+85</strong>
-                        <span data-ar="ورشة عمل ومحاضرة" data-en="Workshops & Talks">ورشة عمل ومحاضرة</span>
-                    </div>
-                    <div class="stat-box">
-                        <strong>+9 سنوات</strong>
-                        <span data-ar="خبرة في التدريب والاستشارات" data-en="Years of Coaching">خبرة في التدريب والاستشارات</span>
-                    </div>
-                </div>
             </div>
 
-            <div class="coach-portrait-card">
-                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=900&q=80" alt="Coach Portrait">
-                <div class="portrait-badge">
+            <div class="hero-trust-card">
+                <div class="trust-item">
+                    <i class="fa-solid fa-user-shield"></i>
                     <div>
-                        <strong style="display: block; font-size: 1rem;">كريم المنصور</strong>
-                        <small style="color: #FDE68A;">متحدث ومدرب تطوير الأعمال</small>
+                        <strong style="display: block;">سرية تامة وحماية البيانات</strong>
+                        <small style="color: #CBD5E1;">التزام مهني كامل بمعايير السرية القانونية والمالية</small>
                     </div>
-                    <span style="background: var(--gold); color: #fff; padding: 4px 10px; border-radius: 6px; font-size: 0.78rem; font-weight: 700;">متاح للحجز</span>
+                </div>
+                <div class="trust-item">
+                    <i class="fa-solid fa-building-columns"></i>
+                    <div>
+                        <strong style="display: block;">حلول مزدوجة (قانونية + مالية)</strong>
+                        <small style="color: #CBD5E1;">فريق مشترك من المحامين والمستشارين الماليين المعتمدين</small>
+                    </div>
+                </div>
+                <div class="trust-item">
+                    <i class="fa-solid fa-file-signature"></i>
+                    <div>
+                        <strong style="display: block;">صياغة عقود ومراجعة استثمارية</strong>
+                        <small style="color: #CBD5E1;">تقليل المخاطر القانونية والضريبية قبل توقيع أي صفقة</small>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- About Section -->
-    <section id="about">
-        <div class="container">
-            <div class="about-box">
-                <div>
-                    <span class="section-tag" style="text-align: right;">رسالتي في التدريب</span>
-                    <h2 style="font-size: 1.9rem; color: var(--navy); margin-bottom: 14px;">التدريب العملي يصنع الفارق الحقيقي</h2>
-                    <p style="color: var(--text-muted); margin-bottom: 14px;">
-                        خلال رحلتي في تدريب الفرق ورواد الأعمال، أدركت أن المعرفة النظرية وحدها لا تكفي ما لم تتحول إلى خطوات يومية واضحة وأدوات قياس حقيقية.
-                    </p>
-                    <p style="color: var(--text-muted);">
-                        في برامجي التدريبية وجلسات التوجيه الخاصة، نركز على التطبيق المباشر، وبناء العقلية القيادية، وإدارة الوقت والأولويات بأسلوب مبسط وعملي.
-                    </p>
-                </div>
-
-                <ul class="pillars-list">
-                    <li><i class="fa-solid fa-check-circle" style="color: var(--gold);"></i> منهجية تطبيقية بعيدًا عن الحشو النظري</li>
-                    <li><i class="fa-solid fa-check-circle" style="color: var(--gold);"></i> خطة متابعة شخصية لكل متدرب أو مشروع</li>
-                    <li><i class="fa-solid fa-check-circle" style="color: var(--gold);"></i> أدوات وقوالب جاهزة للتنفيذ الفوري</li>
-                    <li><i class="fa-solid fa-check-circle" style="color: var(--gold);"></i> متحدث رئيسي في المؤتمرات والفعاليات</li>
-                </ul>
-            </div>
-        </div>
-    </section>
-
-    <!-- Programs & Courses -->
-    <section id="programs" style="background: #F4EFEA;">
+    <!-- Practice Areas -->
+    <section id="practice">
         <div class="container">
             <div class="section-head">
-                <span class="section-tag">الأكاديمية والبرامج</span>
-                <h2 class="section-title">البرامج التدريبية وورش العمل</h2>
-                <p class="section-desc">اختر البرنامج المناسب لمرحلتك الحالية سواء عبر التدريب المباشر أونلاين أو الورش الحضورية.</p>
+                <span class="section-tag">خدماتنا المتخصصة</span>
+                <h2 class="section-title">مجالات الممارسة القانونية والمالية</h2>
+                <p class="section-desc">نقدم باقة متكاملة من الخدمات التي تغطي الجوانب القانونية والتنظيمية والمالية للشركات والأفراد.</p>
             </div>
 
-            <div class="programs-grid">
-                <div class="program-card">
-                    <div class="program-img" style="background-image: url('https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80')">
-                        <span class="program-type">برنامج مكثف • أونلاين</span>
-                    </div>
-                    <div class="program-body">
-                        <div class="program-meta">
-                            <span><i class="fa-regular fa-clock"></i> 6 أسابيع</span>
-                            <span><i class="fa-solid fa-video"></i> 12 جلسة حية</span>
-                        </div>
-                        <h3>معسكر بناء وتطوير المشاريع الناشئة</h3>
-                        <p>خارطة طريق متكاملة من الفكرة ودراسة السوق وحتى إطلاق المنتج وجذب العملاء الأوائل.</p>
-                        <div class="program-footer">
-                            <span class="program-price">$149</span>
-                            <button class="btn btn-navy" style="padding: 9px 18px;" onclick="selectSessionType('معسكر بناء وتطوير المشاريع الناشئة')">
-                                سجّل الآن
-                            </button>
-                        </div>
-                    </div>
+            <div class="filter-tabs">
+                <button class="tab-btn active" onclick="filterPractice('all', this)">جميع التخصصات (6)</button>
+                <button class="tab-btn" onclick="filterPractice('legal', this)">الخدمات القانونية</button>
+                <button class="tab-btn" onclick="filterPractice('financial', this)">الاستشارات المالية والضريبية</button>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card" data-type="legal">
+                    <div class="srv-icon"><i class="fa-solid fa-building"></i></div>
+                    <span class="srv-cat">قانون الشركات</span>
+                    <h3>تأسيس الشركات والحوكمة</h3>
+                    <p>إعداد عقود التأسيس والأنظمة الأساسية للشركات الناشئة والمساهمة، وتسجيلها لدى الجهات المختصة وتنظيم حصص الشركاء.</p>
                 </div>
 
-                <div class="program-card">
-                    <div class="program-img" style="background-image: url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80')">
-                        <span class="program-type">ورشة عمل • حضوري / أونلاين</span>
-                    </div>
-                    <div class="program-body">
-                        <div class="program-meta">
-                            <span><i class="fa-regular fa-clock"></i> 3 أيام مكثفة</span>
-                            <span><i class="fa-solid fa-users"></i> مجموعات صغيرة</span>
-                        </div>
-                        <h3>فن الإلقاء والتواصل القيادي المؤثر</h3>
-                        <p>تعلّم كيف تعرض أفكارك بثقة أمام الجمهور والعملاء وتُدير الحوارات باحترافية عالية.</p>
-                        <div class="program-footer">
-                            <span class="program-price">$95</span>
-                            <button class="btn btn-navy" style="padding: 9px 18px;" onclick="selectSessionType('ورشة فن الإلقاء والتواصل القيادي')">
-                                سجّل الآن
-                            </button>
-                        </div>
-                    </div>
+                <div class="service-card" data-type="legal">
+                    <div class="srv-icon"><i class="fa-solid fa-file-contract"></i></div>
+                    <span class="srv-cat">العقود والاتفاقيات</span>
+                    <h3>صياغة ومراجعة العقود التجارية</h3>
+                    <p>صياغة عقود التوريد، الشراكة، التوزيع، والعمل باللغتين العربية والإنجليزية لحماية حقوقك وتجنب النزاعات المستقبلية.</p>
                 </div>
 
-                <div class="program-card">
-                    <div class="program-img" style="background-image: url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80')">
-                        <span class="program-type">دورة مسجلة + متابعة</span>
-                    </div>
-                    <div class="program-body">
-                        <div class="program-meta">
-                            <span><i class="fa-regular fa-clock"></i> وصول مدى الحياة</span>
-                            <span><i class="fa-solid fa-file-pdf"></i> 15 قالب عمل</span>
-                        </div>
-                        <h3>إدارة الوقت والإنتاجية الذكية (80/20)</h3>
-                        <p>نظام عملي لترتيب الأولويات، التخلص من التشتت، ومضاعفة إنجازك الأسبوعي بهدوء.</p>
-                        <div class="program-footer">
-                            <span class="program-price">$65</span>
-                            <button class="btn btn-navy" style="padding: 9px 18px;" onclick="selectSessionType('دورة إدارة الوقت والإنتاجية الذكية')">
-                                سجّل الآن
-                            </button>
-                        </div>
-                    </div>
+                <div class="service-card" data-type="financial">
+                    <div class="srv-icon"><i class="fa-solid fa-chart-line"></i></div>
+                    <span class="srv-cat">التخطيط المالي</span>
+                    <h3>دراسات الجدوى والتقييم المالي</h3>
+                    <p>إعداد النماذج المالية وتقييم الشركات قبل جولات الاستثمار أو التخارج، وتحليل التدفقات النقدية وتقليل التكاليف.</p>
+                </div>
+
+                <div class="service-card" data-type="financial">
+                    <div class="srv-icon"><i class="fa-solid fa-calculator"></i></div>
+                    <span class="srv-cat">الضرائب والامتثال</span>
+                    <h3>الاستشارات الضريبية والمراجعة</h3>
+                    <p>ضمان الامتثال الضريبي الكامل، مراجعة الإقرارات، وتقديم الحلول القانونية لتنظيم الهيكل الضريبي للمنشأة.</p>
+                </div>
+
+                <div class="service-card" data-type="legal">
+                    <div class="srv-icon"><i class="fa-solid fa-gavel"></i></div>
+                    <span class="srv-cat">تسوية النزاعات</span>
+                    <h3>التقاضي والتحكيم التجاري</h3>
+                    <p>التمثيل القانوني أمام المحاكم الاقتصادية وهيئات التحكيم التجارية، وإدارة التسويات الودية بكفاءة عالية.</p>
+                </div>
+
+                <div class="service-card" data-type="financial">
+                    <div class="srv-icon"><i class="fa-solid fa-handshake-angle"></i></div>
+                    <span class="srv-cat">الاندماج والاستحواذ</span>
+                    <h3>الفحص النافي للجهالة (Due Diligence)</h3>
+                    <p>إجراء الفحص القانوني والمالي الشامل قبل الاستحواذ على الشركات أو الدخول في شراكات استراتيجية كبرى.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Books & Guides -->
-    <section id="books">
+    <!-- Partners & Advisors -->
+    <section id="team" class="bg-soft">
         <div class="container">
             <div class="section-head">
-                <span class="section-tag">إصدارات وموارد</span>
-                <h2 class="section-title">الكتب والأدلة الرقمية</h2>
+                <span class="section-tag">نخبة الخبراء</span>
+                <h2 class="section-title">الشركاء والمستشارون (بيانات افتراضية)</h2>
+                <p class="section-desc">فريق يجمع بين الدقة القانونية والرؤية المالية العملية لخدمة عملائنا.</p>
             </div>
 
-            <div class="books-grid">
-                <div class="book-card">
-                    <div class="book-cover">
-                        <i class="fa-solid fa-book" style="font-size: 1.5rem; margin-bottom: 6px;"></i>
-                        كتاب رقمي
-                    </div>
-                    <div>
-                        <h3 style="font-size: 1.15rem; color: var(--navy); margin-bottom: 6px;">الخطوات الأولى لبناء علامتك الشخصية</h3>
-                        <p style="color: var(--text-muted); font-size: 0.88rem; margin-bottom: 12px;">دليل عملي من 140 صفحة يشرح كيف تبني حضورًا موثوقًا في مجالك وتجذب الفرص.</p>
-                        <button class="btn btn-outline" style="padding: 7px 14px; font-size: 0.84rem;" onclick="alert('معاينة تجريبية للكتاب الرقمي — متاح للتحميل بصيغة PDF عند التخصيص.')">
-                            تحميل فصل مجاني (PDF)
-                        </button>
+            <div class="team-grid">
+                <div class="partner-card">
+                    <div class="partner-img" style="background-image: url('https://images.unsplash.com/photo-1556157382-97eda2d62296?auto=format&fit=crop&w=800&q=80')"></div>
+                    <div class="partner-body">
+                        <span class="partner-role">الشريك المؤسس — محامٍ بالنقض</span>
+                        <h3>أ. طارق الهاشمي</h3>
+                        <p>خبرة 16 عامًا في قانون الشركات، العقود الدولية، والتحكيم التجاري وتسوية النزاعات الاستثمارية.</p>
                     </div>
                 </div>
 
-                <div class="book-card">
-                    <div class="book-cover">
-                        <i class="fa-solid fa-clipboard-list" style="font-size: 1.5rem; margin-bottom: 6px;"></i>
-                        حقيبة أدوات
+                <div class="partner-card">
+                    <div class="partner-img" style="background-image: url('https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80')"></div>
+                    <div class="partner-body">
+                        <span class="partner-role">شريك الاستشارات المالية والضريبية</span>
+                        <h3>أ. ليلى المنياوي</h3>
+                        <p>مستشارة مالية معتمدة متخصصة في التخطيط المالي، تقييم الشركات الناشئة، والامتثال الضريبي.</p>
                     </div>
-                    <div>
-                        <h3 style="font-size: 1.15rem; color: var(--navy); margin-bottom: 6px;">مفكرة التخطيط السنوي والربعي للقادة</h3>
-                        <p style="color: var(--text-muted); font-size: 0.88rem; margin-bottom: 12px;">قوالب جاهزة لتقسيم الأهداف الكبيرة إلى مهام أسبوعية قابلة للقياس والمتابعة.</p>
-                        <button class="btn btn-outline" style="padding: 7px 14px; font-size: 0.84rem;" onclick="alert('معاينة تجريبية لمفكرة التخطيط — يمكن ربطها بمتجر رقمي أو رابط تحميل مباشر.')">
-                            اطلب النسخة الرقمية
-                        </button>
+                </div>
+
+                <div class="partner-card">
+                    <div class="partner-img" style="background-image: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80')"></div>
+                    <div class="partner-body">
+                        <span class="partner-role">مستشار الملكية الفكرية والتقنية</span>
+                        <h3>أ. عمر السيوفي</h3>
+                        <p>متخصص في تسجيل العلامات التجارية، عقود البرمجيات والتجارة الإلكترونية، وحماية البيانات.</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Testimonials -->
-    <section id="reviews" style="background: #F4EFEA;">
+    <!-- Legal & Financial Insights -->
+    <section id="insights">
         <div class="container">
             <div class="section-head">
-                <span class="section-tag">آراء المتدربين</span>
-                <h2 class="section-title">قصص نجاح وتجارب حقيقية</h2>
+                <span class="section-tag">معرفة وتوعية</span>
+                <h2 class="section-title">أحدث المقالات والموجزات القانونية والمالية</h2>
             </div>
 
-            <div class="testimonials-grid">
-                <div class="review-card">
-                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-                    <p>"الجلسة الاستشارية ساعدتني أرتب أولويات مشروعي في ساعة واحدة بدل شهور من التردد. أسلوب عملي وواضح جدًا."</p>
-                    <div class="reviewer">
-                        <div class="reviewer-avatar">م</div>
-                        <div>
-                            <strong style="display: block; font-size: 0.95rem;">مروة الشافعي</strong>
-                            <small style="color: var(--text-muted);">مؤسسة متجر إلكتروني</small>
-                        </div>
-                    </div>
+            <div class="articles-grid">
+                <div class="article-card">
+                    <span class="article-tag">قانون الشركات</span>
+                    <h3>أهم 5 بنود يجب مراجعتها في اتفاقية الشركاء قبل التوقيع</h3>
+                    <p>كيف تحمي حصتك وتنظم آلية اتخاذ القرار والتخارج في الشركات الناشئة لتجنب الخلافات المستقبلية.</p>
+                    <button class="read-btn" onclick="openArticle('أهم 5 بنود يجب مراجعتها في اتفاقية الشركاء', 'تشمل البنود الجوهرية في اتفاقية الشركاء: تحديد نسب الملكية وجدول الاستحقاق (Vesting)، صلاحيات الإدارة والتوقيع، آلية فض النزاعات، شروط بيع الحصص للغير (Right of First Refusal)، وحماية الملكية الفكرية للمشروع.')">
+                        اقرأ الموجز <i class="fa-solid fa-arrow-left"></i>
+                    </button>
                 </div>
 
-                <div class="review-card">
-                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-                    <p>"معسكر بناء المشاريع غيّر طريقة تفكيري في التسعير والتعامل مع العملاء. أنصح به أي شخص يبدأ مشروعه."</p>
-                    <div class="reviewer">
-                        <div class="reviewer-avatar">ط</div>
-                        <div>
-                            <strong style="display: block; font-size: 0.95rem;">طارق عبدالرحمن</strong>
-                            <small style="color: var(--text-muted);">مهندس ورائد أعمال</small>
-                        </div>
-                    </div>
+                <div class="article-card">
+                    <span class="article-tag">استشارات مالية</span>
+                    <h3>كيف تفصل بين الذمة المالية الشخصية ومالية شركتك؟</h3>
+                    <p>خطوات عملية لضبط التدفقات النقدية، تحديد رواتب المؤسسين، وبناء ميزانية تشغيلية واضحة.</p>
+                    <button class="read-btn" onclick="openArticle('كيف تفصل بين الذمة المالية الشخصية ومالية شركتك؟', 'الفصل المالي يبدأ بفتح حساب بنكي مستقل للشركة، تحديد راتب شهري ثابت للمؤسسين، تسجيل كل المصروفات التشغيلية بفواتير رسمية، وإعداد تقرير شهري للأرباح والخسائر لمعرفة الربحية الحقيقية.')">
+                        اقرأ الموجز <i class="fa-solid fa-arrow-left"></i>
+                    </button>
                 </div>
 
-                <div class="review-card">
-                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-                    <p>"ورشة التواصل القيادي كانت نقطة تحول في طريقة عرضي للأفكار في الاجتماعات والمؤتمرات."</p>
-                    <div class="reviewer">
-                        <div class="reviewer-avatar">ن</div>
-                        <div>
-                            <strong style="display: block; font-size: 0.95rem;">ندى الحسيني</strong>
-                            <small style="color: var(--text-muted);">مديرة تطوير أعمال</small>
-                        </div>
-                    </div>
+                <div class="article-card">
+                    <span class="article-tag">التجارة الإلكترونية</span>
+                    <h3>المتطلبات القانونية والضريبية للمتاجر الإلكترونية والمنصات</h3>
+                    <p>نظرة سريعة على سياسات الاسترجاع والخصوصية والتسجيل الضريبي لحماية نشاطك الرقمي.</p>
+                    <button class="read-btn" onclick="openArticle('المتطلبات القانونية للمتاجر الإلكترونية والمنصات', 'يتطلب النشاط الرقمي المنظم وجود سجل تجاري وبطاقة ضريبية، صياغة واضحة لشروط الاستخدام وسياسة الخصوصية وحماية بيانات العملاء، وتوضيح سياسة الاستبدال والاسترجاع بما يتوافق مع قانون حماية المستهلك.')">
+                        اقرأ الموجز <i class="fa-solid fa-arrow-left"></i>
+                    </button>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 1-on-1 Session Booking -->
-    <section id="booking">
+    <!-- Confidential Consultation Form -->
+    <section id="consultation">
         <div class="container">
-            <div class="booking-card">
-                <div class="booking-info">
-                    <span style="color: #FBBF24; font-weight: 700; font-size: 0.9rem;">جلسات فردية & دعوات الفعاليات</span>
-                    <h2>احجز جلستك الاستشارية الخاصة (1-on-1)</h2>
-                    <p>سواء كنت تحتاج مراجعة لخطة مشروعك، توجيهًا في مسارك المهني، أو دعوة للتحدث في فعالية تدريبية، اختر الموعد المناسب وسنتواصل معك لتأكيد التفاصيل.</p>
-                    <ul class="booking-list">
-                        <li><i class="fa-solid fa-video"></i> متاحة أونلاين عبر Zoom أو حضوريًا</li>
-                        <li><i class="fa-solid fa-file-lines"></i> ملخص مكتوب بخطوات التنفيذ بعد الجلسة</li>
-                        <li><i class="fa-solid fa-microphone-lines"></i> إمكانية حجز متحدث للمؤتمرات والشركات</li>
-                    </ul>
+            <div class="consult-box">
+                <div class="consult-info">
+                    <span style="color: var(--gold-light); font-weight: 700; font-size: 0.9rem;">تواصل معنا</span>
+                    <h2>احجز استشارة قانونية أو مالية</h2>
+                    <p>حدد نوع الاستشارة وموعدك المناسب، وسيقوم فريقنا بتأكيد الجلسة وإرسال المتطلبات الأولية بكل سرية واحترافية.</p>
+                    <div class="nda-badge">
+                        <i class="fa-solid fa-lock"></i>
+                        <span>جميع البيانات والمستندات المرسلة تخضع لاتفاقية السرية المهنية ولا يتم مشاركتها مع أي طرف ثالث.</span>
+                    </div>
                 </div>
 
-                <div class="booking-form">
-                    <form onsubmit="submitBooking(event)">
+                <div class="consult-form">
+                    <form onsubmit="submitConsultation(event)">
                         <div class="form-row">
                             <div class="form-group">
-                                <label>الاسم الكامل *</label>
-                                <input type="text" id="clientName" class="form-control" placeholder="أدخل اسمك" required>
+                                <label>الاسم الكامل / اسم الشركة *</label>
+                                <input type="text" id="consultName" class="form-control" placeholder="أدخل الاسم" required>
                             </div>
                             <div class="form-group">
-                                <label>رقم الواتساب / الهاتف *</label>
+                                <label>رقم الهاتف / الواتساب *</label>
                                 <input type="tel" class="form-control" placeholder="0100 000 0000" required>
                             </div>
                         </div>
 
-                        <div class="form-group">
-                            <label>نوع الجلسة أو البرنامج المطلوب *</label>
-                            <select id="sessionSelect" class="form-control" required>
-                                <option value="جلسة استشارية فردية (60 دقيقة)">جلسة استشارية فردية (60 دقيقة)</option>
-                                <option value="معسكر بناء وتطوير المشاريع الناشئة">معسكر بناء وتطوير المشاريع الناشئة</option>
-                                <option value="ورشة فن الإلقاء والتواصل القيادي">ورشة فن الإلقاء والتواصل القيادي</option>
-                                <option value="دورة إدارة الوقت والإنتاجية الذكية">دورة إدارة الوقت والإنتاجية الذكية</option>
-                                <option value="دعوة متحدث لفعالية أو تدريب شركة">دعوة متحدث لفعالية أو تدريب شركة</option>
-                            </select>
-                        </div>
-
                         <div class="form-row">
                             <div class="form-group">
-                                <label>التاريخ المفضل *</label>
-                                <input type="date" class="form-control" required>
+                                <label>مجال الاستشارة *</label>
+                                <select class="form-control" required>
+                                    <option>استشارة قانونية وتأسيس شركات</option>
+                                    <option>صياغة ومراجعة عقود</option>
+                                    <option>استشارة مالية وتقييم استثماري</option>
+                                    <option>استشارة ضريبية ومراجعة</option>
+                                    <option>تقاضي وتحكيم تجاري</option>
+                                </select>
                             </div>
                             <div class="form-group">
-                                <label>الفترة المناسبة</label>
+                                <label>طريقة انعقاد الجلسة</label>
                                 <select class="form-control">
-                                    <option>الفترة الصباحية (10 ص - 1 م)</option>
-                                    <option>فترة بعد الظهر (2 م - 5 م)</option>
-                                    <option>الفترة المسائية (6 م - 9 م)</option>
+                                    <option>اجتماع أونلاين (Zoom / Meet)</option>
+                                    <option>حضور في مقر المكتب</option>
+                                    <option>مكالمة هاتفية</option>
                                 </select>
                             </div>
                         </div>
 
                         <div class="form-group">
-                            <label>هدفك من الجلسة باختصار</label>
-                            <textarea class="form-control" rows="2" placeholder="اكتب الموضوع الذي تود مناقشته..."></textarea>
+                            <label>نبذة مختصرة عن الموضوع *</label>
+                            <textarea class="form-control" rows="3" required placeholder="اشرح باختصار طبيعة الاستشارة المطلوبة..."></textarea>
                         </div>
 
                         <button type="submit" class="btn btn-gold" style="width: 100%;">
-                            <i class="fa-solid fa-calendar-check"></i> تأكيد طلب الحجز
+                            <i class="fa-solid fa-paper-plane"></i> إرسال طلب الاستشارة
                         </button>
                     </form>
                 </div>
@@ -1019,28 +970,81 @@
     <!-- Footer -->
     <footer>
         <div class="container">
-            <div class="social-row">
-                <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
-                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                <a href="#" aria-label="Podcast"><i class="fa-solid fa-podcast"></i></a>
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#" class="logo" style="margin-bottom: 12px;">
+                        <div class="logo-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+                        <span>الميزان للاستشارات</span>
+                    </a>
+                    <p>مكتب محاماة واستشارات مالية وقانونية متكامل لدعم الشركات ورواد الأعمال بحلول دقيقة وموثوقة.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>التخصصات</h4>
+                    <ul>
+                        <li><a href="#practice">تأسيس الشركات والحوكمة</a></li>
+                        <li><a href="#practice">صياغة العقود التجارية</a></li>
+                        <li><a href="#practice">الاستشارات المالية والضريبية</a></li>
+                        <li><a href="#practice">التقاضي والتحكيم</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>بيانات التواصل (نموذج عرض)</h4>
+                    <ul>
+                        <li><i class="fa-solid fa-envelope"></i> info@almizan-demo.com</li>
+                        <li><i class="fa-solid fa-phone"></i> +20 100 000 0000</li>
+                        <li><i class="fa-solid fa-location-dot"></i> القاهرة — نموذج عرض افتراضي</li>
+                    </ul>
+                </div>
             </div>
-            <p>© 2026 كريم المنصور (نموذج عرض تفاعلي لموقع مدرب وهوية شخصية — Demo Portfolio). جميع الحقوق محفوظة.</p>
+
+            <div class="footer-bottom">
+                <p>© 2026 الميزان للاستشارات القانونية والمالية (نموذج عرض تفاعلي — Demo Template). جميع الحقوق محفوظة.</p>
+            </div>
         </div>
     </footer>
 
+    <!-- Article Reader Modal -->
+    <div class="modal" id="articleModal" onclick="if(event.target === this) closeArticle()">
+        <div class="modal-card">
+            <button class="close-modal" onclick="closeArticle()">&times;</button>
+            <span class="section-tag">موجز قانوني ومالي</span>
+            <h3 id="modalArtTitle" style="color: var(--navy-dark); font-size: 1.3rem; margin-bottom: 12px;">عنوان المقال</h3>
+            <p id="modalArtBody" style="color: var(--text-muted); margin-bottom: 22px;">محتوى المقال</p>
+            <button class="btn btn-gold" onclick="closeArticle()">إغلاق</button>
+        </div>
+    </div>
+
     <script>
-        function selectSessionType(programName) {
-            document.getElementById('sessionSelect').value = programName;
-            document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+        function filterPractice(type, btn) {
+            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            document.querySelectorAll('.service-card').forEach(card => {
+                if (type === 'all' || card.getAttribute('data-type') === type) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
         }
 
-        function submitBooking(e) {
+        function openArticle(title, body) {
+            document.getElementById('modalArtTitle').innerText = title;
+            document.getElementById('modalArtBody').innerText = body;
+            document.getElementById('articleModal').classList.add('open');
+        }
+
+        function closeArticle() {
+            document.getElementById('articleModal').classList.remove('open');
+        }
+
+        function submitConsultation(e) {
             e.preventDefault();
-            const name = document.getElementById('clientName').value;
-            const session = document.getElementById('sessionSelect').value;
-            const code = 'KM-' + Math.floor(1000 + Math.random() * 9000);
-            alert(`شكرًا لك يا ${name}!\nتم استلام طلب حجز (${session}) بنجاح.\nرقم المرجع التجريبي: ${code}`);
+            const name = document.getElementById('consultName').value;
+            const ref = 'MZ-' + Math.floor(1000 + Math.random() * 9000);
+            alert(`تم تسجيل طلب الاستشارة السرية لـ (${name}) بنجاح.\nرقم الملف المرجعي التجريبي: ${ref}`);
             e.target.reset();
         }
 
